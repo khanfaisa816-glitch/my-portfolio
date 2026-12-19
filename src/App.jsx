@@ -1,4 +1,5 @@
 ﻿import { useEffect } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Masthead from "./components/Masthead";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -47,6 +48,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }
