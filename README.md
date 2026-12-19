@@ -1,16 +1,111 @@
-# React + Vite
+﻿# Shah Faisal Khan — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal developer portfolio built with React and Vite. The site presents my profile, skills, selected work, learning journey, GitHub presence, and contact details in a custom editorial-style interface.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio is designed as a clean, typography-led single-page website with responsive layouts and smooth section navigation. Content is kept editable in one data file so updates are easy without changing component structure.
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- GSAP (installed)
 
-## Expanding the Oxlint configuration
+## Sections
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Opening / Hero** — introduction and primary calls to action
+- **Profile** — short bio and personal details
+- **Capabilities** — technical skills and tools
+- **Selected Work** — featured project case study (FindBack)
+- **Trajectory** — learning and development journey
+- **Public Record** — GitHub profile/repository links and contribution graph
+- **Contact** — direct contact details and a validated contact form
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Install
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Customize Content
+
+Most portfolio content is stored in:
+
+- `src/data/siteData.js`
+
+Update this file to change:
+
+- Name, role, location, and email
+- Social links (GitHub / LinkedIn)
+- Skills/capabilities
+- Project details and links
+- Journey/trajectory items
+- Formspree ID for the contact form (`formspreeId`)
+
+### Images
+
+- Profile image: `public/images/profile.jpg`
+- FindBack preview image: `public/images/findback-preview.svg`
+
+Replace these files (or update the paths in code/data) to use your own images.
+
+## Contact Form Behavior
+
+The contact form includes client-side validation.
+
+- If `formspreeId` is set in `src/data/siteData.js`, the form submits via Formspree.
+- If `formspreeId` is empty, the form opens a prefilled `mailto:` message instead.
+
+## Project Structure
+
+```text
+src/
+  components/    UI sections and shared components
+  data/          Editable site content
+  hooks/         Small reusable hooks
+  utils/         Utilities (smooth scrolling)
+  App.jsx        Page composition
+  index.css      Global styles
+public/
+  images/        Portfolio images
+```
+
+## Notes
+
+- This project uses real project/profile links and avoids fake stats or achievements.
+- The repository is configured for a static Vite build and can be deployed on platforms like Vercel.
