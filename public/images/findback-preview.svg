@@ -1,0 +1,140 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="FindBack app preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FBF8"/>
+      <stop offset="100%" stop-color="#EDF6F1"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2F8F62"/>
+      <stop offset="100%" stop-color="#57B889"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#163225" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(47,143,98,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <circle cx="1280" cy="170" r="220" fill="#DCEFE5" opacity="0.9"/>
+  <circle cx="260" cy="820" r="180" fill="#E6F3EC" opacity="0.9"/>
+
+  <!-- Browser frame -->
+  <g filter="url(#softShadow)">
+    <rect x="120" y="110" rx="28" ry="28" width="1360" height="780" fill="#FFFFFF" stroke="#D7E7DD"/>
+    <rect x="120" y="110" rx="28" ry="28" width="1360" height="72" fill="#F6FAF8" stroke="#DCE9E2"/>
+    <circle cx="160" cy="146" r="8" fill="#E07A6A"/>
+    <circle cx="186" cy="146" r="8" fill="#EBCB7A"/>
+    <circle cx="212" cy="146" r="8" fill="#7AC79E"/>
+    <rect x="540" y="126" rx="12" width="520" height="40" fill="#FFFFFF" stroke="#D7E7DD"/>
+    <text x="800" y="152" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="16" fill="#6F8A7C">findback.app</text>
+  </g>
+
+  <!-- Sidebar -->
+  <g>
+    <rect x="160" y="220" rx="20" width="240" height="620" fill="#FBFDFB" stroke="#DCE9E2"/>
+    <rect x="186" y="250" rx="12" width="44" height="44" fill="#EAF6F0" stroke="#BBDCCC"/>
+    <path d="M198 272l10-10 10 10-10 10z" fill="none" stroke="#2F8F62" stroke-width="2"/>
+    <text x="242" y="279" font-family="Sora, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F3A2D">FindBack</text>
+
+    <rect x="186" y="330" rx="12" width="188" height="44" fill="#2F8F62"/>
+    <circle cx="206" cy="352" r="4" fill="#EFFFF7"/>
+    <text x="222" y="357" font-family="DM Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#F7FFFB">Dashboard</text>
+
+    <g fill="#6F857A" font-family="DM Sans, Arial, sans-serif" font-size="15">
+      <text x="222" y="414">Report item</text>
+      <text x="222" y="462">Search items</text>
+      <text x="222" y="510">My reports</text>
+      <text x="222" y="558">Messages</text>
+    </g>
+    <g fill="none" stroke="#8AA396" stroke-width="1.6">
+      <circle cx="206" cy="409" r="5"/><circle cx="206" cy="457" r="5"/><circle cx="206" cy="505" r="5"/><circle cx="206" cy="553" r="5"/>
+    </g>
+
+    <rect x="186" y="740" rx="16" width="188" height="74" fill="#F1F9F5" stroke="#CFE5D8"/>
+    <circle cx="214" cy="777" r="7" fill="#2F8F62"/>
+    <text x="232" y="772" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#5F7A6D">Items reunited</text>
+    <text x="232" y="796" font-family="Sora, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F3A2D">128</text>
+  </g>
+
+  <!-- Main content -->
+  <g>
+    <text x="450" y="272" font-family="Sora, Arial, sans-serif" font-size="34" font-weight="700" fill="#1F3A2D">Lost something? Let's bring it back.</text>
+    <text x="450" y="304" font-family="DM Sans, Arial, sans-serif" font-size="17" fill="#6C8478">Report, discover, and recover lost belongings in one clear platform.</text>
+
+    <!-- Search bar -->
+    <rect x="450" y="336" rx="16" width="700" height="58" fill="#FFFFFF" stroke="#D7E7DD"/>
+    <circle cx="482" cy="365" r="10" fill="none" stroke="#7A978A" stroke-width="1.8"/>
+    <line x1="489" y1="372" x2="497" y2="380" stroke="#7A978A" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="512" y="371" font-family="DM Sans, Arial, sans-serif" font-size="16" fill="#7E968A">Search for a lost phone, wallet, keys...</text>
+    <rect x="1178" y="336" rx="16" width="170" height="58" fill="url(#accent)"/>
+    <text x="1263" y="371" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#F7FFFB">Report Item</text>
+
+    <!-- Stats cards -->
+    <g>
+      <rect x="450" y="430" rx="18" width="210" height="110" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <text x="474" y="462" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#7A8F84" letter-spacing="1">ACTIVE REPORTS</text>
+      <text x="474" y="506" font-family="Sora, Arial, sans-serif" font-size="38" font-weight="700" fill="#1F3A2D">24</text>
+      <circle cx="622" cy="492" r="18" fill="#ECF7F1" stroke="#BFDCCC"/>
+      <path d="M614 492h16M622 484v16" stroke="#2F8F62" stroke-width="1.8"/>
+
+      <rect x="684" y="430" rx="18" width="210" height="110" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <text x="708" y="462" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#7A8F84" letter-spacing="1">MATCHES FOUND</text>
+      <text x="708" y="506" font-family="Sora, Arial, sans-serif" font-size="38" font-weight="700" fill="#1F3A2D">12</text>
+      <circle cx="856" cy="492" r="18" fill="#ECF7F1" stroke="#BFDCCC"/>
+      <path d="M848 493l5 5 10-12" fill="none" stroke="#2F8F62" stroke-width="1.8" stroke-linecap="round"/>
+
+      <rect x="918" y="430" rx="18" width="210" height="110" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <text x="942" y="462" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#7A8F84" letter-spacing="1">RECOVERED</text>
+      <text x="942" y="506" font-family="Sora, Arial, sans-serif" font-size="38" font-weight="700" fill="#1F3A2D">8</text>
+      <circle cx="1090" cy="492" r="18" fill="#ECF7F1" stroke="#BFDCCC"/>
+      <path d="M1082 492l5 5 11-12" fill="none" stroke="#2F8F62" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Item cards -->
+    <text x="450" y="590" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="600" fill="#1F3A2D">Recent found items</text>
+    <text x="1098" y="590" font-family="DM Sans, Arial, sans-serif" font-size="14" fill="#2F8F62">View all</text>
+
+    <g>
+      <rect x="450" y="620" rx="18" width="280" height="200" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <rect x="470" y="640" rx="14" width="240" height="92" fill="#F2F8F5" stroke="#D6E8DE"/>
+      <rect x="560" y="662" rx="10" width="60" height="38" fill="#E8F5EE" stroke="#9BCAB1"/>
+      <circle cx="590" cy="681" r="6" fill="#2F8F62"/>
+      <path d="M575 700c4-8 26-8 30 0" fill="none" stroke="#2F8F62" stroke-width="1.8"/>
+      <text x="470" y="764" font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F3A2D">Black Wallet</text>
+      <text x="470" y="788" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#70877C">Found near Library • 2h ago</text>
+      <rect x="640" y="770" rx="10" width="70" height="28" fill="#EAF6F0" stroke="#BBDCCC"/>
+      <text x="675" y="789" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="11" fill="#2F8F62">FOUND</text>
+
+      <rect x="754" y="620" rx="18" width="280" height="200" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <rect x="774" y="640" rx="14" width="240" height="92" fill="#F2F8F5" stroke="#D6E8DE"/>
+      <rect x="860" y="662" rx="8" width="68" height="40" fill="#E8F5EE" stroke="#9BCAB1"/>
+      <circle cx="878" cy="682" r="6" fill="none" stroke="#2F8F62" stroke-width="1.6"/>
+      <circle cx="906" cy="682" r="6" fill="none" stroke="#2F8F62" stroke-width="1.6"/>
+      <path d="M884 682h16" stroke="#2F8F62" stroke-width="1.6"/>
+      <text x="774" y="764" font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F3A2D">Keys</text>
+      <text x="774" y="788" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#70877C">Found at Cafeteria • 5h ago</text>
+      <rect x="944" y="770" rx="10" width="70" height="28" fill="#F4FAF7" stroke="#CFE3D8"/>
+      <text x="979" y="789" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="11" fill="#4E7A67">MATCH</text>
+
+      <rect x="1058" y="620" rx="18" width="290" height="200" fill="#FFFFFF" stroke="#DCE9E2"/>
+      <rect x="1078" y="640" rx="14" width="250" height="92" fill="#F2F8F5" stroke="#D6E8DE"/>
+      <rect x="1178" y="658" rx="10" width="50" height="78" fill="#E8F5EE" stroke="#9BCAB1"/>
+      <rect x="1186" y="668" rx="3" width="34" height="50" fill="#F7FCF9"/>
+      <circle cx="1203" cy="726" r="2.5" fill="#2F8F62"/>
+      <text x="1078" y="764" font-family="DM Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F3A2D">Smartphone</text>
+      <text x="1078" y="788" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#70877C">Found in Lab Block • 1d ago</text>
+      <rect x="1258" y="770" rx="10" width="70" height="28" fill="#F7FAF8" stroke="#D7E7DD"/>
+      <text x="1293" y="789" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="11" fill="#5E7A6D">NEW</text>
+    </g>
+  </g>
+
+  <!-- Floating label -->
+  <g>
+    <rect x="1188" y="250" rx="16" width="220" height="54" fill="#FFFFFF" stroke="#CFE3D8"/>
+    <circle cx="1215" cy="277" r="6" fill="#2F8F62"/>
+    <text x="1232" y="282" font-family="DM Sans, Arial, sans-serif" font-size="14" fill="#355A48">Real people. Real returns.</text>
+  </g>
+</svg>
