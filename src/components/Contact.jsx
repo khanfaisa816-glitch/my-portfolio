@@ -107,13 +107,13 @@ export default function Contact() {
                   </div>
                   <div className="py-5 border-b border-[#D8D2C9]">
                     <p className="meta-label">LinkedIn</p>
-                    <a href={site.socials.linkedin} target="_blank" rel="noreferrer noopener" className="mt-2 inline-flex items-center gap-2 text-[16px] text-[#141414] hover:text-[#D94A2B] transition-colors link-arrow">
+                    <a href={site.socials.linkedin} target="_blank" rel="noreferrer noopener" data-cursor="magnetic" data-cursor-color="#0A66C2" className="mt-2 inline-flex items-center gap-2 text-[16px] text-[#141414] hover:text-[#D94A2B] transition-colors link-arrow">
                       <span>Connect on LinkedIn</span><span aria-hidden="true">↗</span>
                     </a>
                   </div>
                   <div className="py-5 border-b border-[#D8D2C9]">
                     <p className="meta-label">GitHub</p>
-                    <a href={site.socials.github} target="_blank" rel="noreferrer noopener" className="mt-2 inline-flex items-center gap-2 text-[16px] text-[#141414] hover:text-[#D94A2B] transition-colors link-arrow">
+                    <a href={site.socials.github} target="_blank" rel="noreferrer noopener" data-cursor="magnetic" data-cursor-color="#24292F" className="mt-2 inline-flex items-center gap-2 text-[16px] text-[#141414] hover:text-[#D94A2B] transition-colors link-arrow">
                       <span>github.com/khanfaisa816-glitch</span><span aria-hidden="true">↗</span>
                     </a>
                   </div>
@@ -171,3 +171,4 @@ export default function Contact() {
     </section>
   );
 }
+

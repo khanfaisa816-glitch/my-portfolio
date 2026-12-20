@@ -1,6 +1,7 @@
 ﻿import { motion, useReducedMotion } from "framer-motion";
 import { site } from "../data/siteData";
 import { scrollToHash } from "../utils/scroll";
+import SocialIcon from "./SocialIcon";
 
 const ease = [0.22, 1, 0.36, 1];
 
@@ -63,22 +64,27 @@ export default function Hero() {
             </div>
 
             {/* portrait / right column */}
-            <motion.div {...v(0.5)} className="col-span-10 sm:col-span-6 md:col-span-5 lg:col-span-4 lg:pt-1">
-              <div className="relative aspect-[4/5] overflow-hidden bg-[#E7E1D9] border border-[#D8D2C9] rounded-[10px]">
-                <img
-                  src="/images/profile.jpg"
-                  alt="Portrait of Shah Faisal Khan"
-                  className="absolute inset-0 h-full w-full object-cover object-[center_18%] editorial-img"
-                  loading="eager"
-                  decoding="async"
-                  fetchPriority="high"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#141414]/20 to-transparent pointer-events-none" />
-                <div className="absolute bottom-0 left-0 right-0 p-4 flex justify-between items-end">
-                  <span className="font-mono text-[9px] tracking-[0.16em] uppercase text-[#F5F1EC]/90 bg-[#141414]/55 px-2 py-1 rounded-[3px]">SFK / 2026</span>
+            <motion.div {...v(0.5)} className="col-span-10 col-start-2 sm:col-span-8 sm:col-start-3 md:col-span-5 md:col-start-auto lg:col-span-4 lg:pt-1">
+              <motion.div
+                animate={reduce ? undefined : { y: [0, -8, 0] }}
+                transition={reduce ? undefined : { duration: 7, repeat: Infinity, ease: "easeInOut" }}
+              >
+                <div className="relative aspect-[4/5] overflow-hidden bg-[#E7E1D9] border border-[#D8D2C9] rounded-[10px] shadow-[0_18px_50px_rgba(20,20,20,0.08)]">
+                  <img
+                    src="/images/profile.jpg"
+                    alt="Portrait of Shah Faisal Khan"
+                    className="absolute inset-0 h-full w-full object-cover object-[center_18%] editorial-img"
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#141414]/20 to-transparent pointer-events-none" />
+                  <div className="absolute bottom-0 left-0 right-0 p-4 flex justify-between items-end">
+                    <span className="font-mono text-[9px] tracking-[0.16em] uppercase text-[#F5F1EC]/90 bg-[#141414]/55 px-2 py-1 rounded-[3px]">SFK / 2026</span>
+                  </div>
                 </div>
-              </div>
-              <p className="mt-3 font-mono text-[10px] tracking-[0.14em] uppercase text-[#6F6A63]">
+              </motion.div>
+              <p className="mt-3 font-mono text-[10px] tracking-[0.14em] uppercase text-[#6F6A63] text-center md:text-left">
                 Fig. 01 — Shah Faisal Khan
               </p>
             </motion.div>
@@ -114,15 +120,14 @@ export default function Hero() {
           <div className="col-span-12 md:col-span-3 md:col-start-10 md:text-right flex md:justify-end items-end">
             <div className="flex items-center gap-4 md:flex-col md:items-end md:gap-5">
               <div className="flex items-center gap-3">
-                <a href={site.socials.github} target="_blank" rel="noreferrer noopener" aria-label="GitHub" className="inline-flex items-center justify-center w-11 h-11 border border-[#CFC8BE] text-[#141414] hover:bg-[#141414] hover:text-[#F5F1EC] hover:border-[#141414] transition-colors duration-300 rounded-[4px]">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                </a>
-                <a href={site.socials.linkedin} target="_blank" rel="noreferrer noopener" aria-label="LinkedIn" className="inline-flex items-center justify-center w-11 h-11 border border-[#CFC8BE] text-[#141414] hover:bg-[#141414] hover:text-[#F5F1EC] hover:border-[#141414] transition-colors duration-300 rounded-[4px]">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                </a>
+                <SocialIcon kind="github" href={site.socials.github} />
+                <SocialIcon kind="linkedin" href={site.socials.linkedin} />
               </div>
               <p className="font-mono text-[10px] tracking-[0.16em] uppercase text-[#6F6A63]">
-                Scroll to explore
+                <span className="inline-flex items-center gap-2">
+                  <motion.span aria-hidden="true" className="inline-block w-1.5 h-1.5 rounded-full bg-[#D94A2B]" animate={reduce ? undefined : { opacity: [0.3, 1, 0.3], scale: [1, 1.4, 1] }} transition={reduce ? undefined : { duration: 1.8, repeat: Infinity }} />
+                  Scroll to explore
+                </span>
               </p>
             </div>
           </div>
@@ -131,3 +136,6 @@ export default function Hero() {
     </section>
   );
 }
+
+
+

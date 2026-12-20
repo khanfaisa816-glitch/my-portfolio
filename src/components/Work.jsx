@@ -64,7 +64,7 @@ export default function Work() {
             </Reveal>
 
             <Reveal delay={0.12} className="mt-10">
-              <figure className="border border-[#D8D2C9] bg-[#EAE5DE] overflow-hidden rounded-[10px]">
+              <figure data-cursor="view" className="border border-[#D8D2C9] bg-[#EAE5DE] overflow-hidden rounded-[10px]">
                 <div className="aspect-[16/10] overflow-hidden">
                   <img
                     src={p.image}
@@ -107,13 +107,21 @@ export default function Work() {
             </div>
 
             <Reveal delay={0.1}>
-              <div className="mt-12 pt-6 border-t border-[#D8D2C9] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div className="mt-12 pt-6 border-t border-[#D8D2C9] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
                 <p className="font-mono text-[10px] tracking-[0.16em] uppercase text-[#6F6A63]">
                   Archive in progress — more work to come.
                 </p>
-                <a href={p.live} target="_blank" rel="noreferrer noopener" className="btn-line">
+                <a
+                  href={p.live}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  data-cursor="magnetic"
+                  data-cursor-color="#D94A2B"
+                  className="group inline-flex items-center gap-3 self-start sm:self-auto px-5 py-3 border border-[#CFC8BE] bg-[#F5F1EC] text-[#141414] font-mono text-[11px] tracking-[0.14em] uppercase transition-all duration-300 hover:border-[#D94A2B] hover:text-[#D94A2B] hover:bg-[#FBF4F1]"
+                >
+                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#2F8F62] group-hover:bg-[#D94A2B] transition-colors" aria-hidden="true" />
                   <span>Visit FindBack</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"><path d="M7 17 17 7M7 7h10v10"/></svg>
                 </a>
               </div>
             </Reveal>
@@ -123,3 +131,5 @@ export default function Work() {
     </section>
   );
 }
+
+

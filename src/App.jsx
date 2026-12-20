@@ -1,5 +1,7 @@
 ﻿import { useEffect } from "react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
+import CustomCursor from "./components/CustomCursor";
+import "./components/CustomCursor.css";
 import Masthead from "./components/Masthead";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -49,6 +51,7 @@ export default function App() {
       </main>
       <Footer />
       <SpeedInsights />
+      <CustomCursor />
     </div>
   );
 }
